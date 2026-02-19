@@ -1,0 +1,10 @@
+cradle:
+  cabal:
+    - path: "src"
+      component: "lib:xmonad"
+
+    - path: "./Main.hs"
+      component: "xmonad:exe:xmonad"
+
+    - path: "tests"
+      component: "xmonad:test:properties"
