@@ -17,6 +17,8 @@ import Properties.View
 import Properties.Workspace
 import Properties.Layout.Full
 import Properties.Layout.Tall
+import Properties.River.WindowManager
+import Properties.River.WindowManager.TextProtocol
 
 import System.Environment
 import Text.Printf
@@ -200,6 +202,22 @@ tests =
 
   ,("pointWithin",        property prop_point_within)
   ,("pointWithin mirror", property prop_point_within_mirror)
+
+  -- river 0.4 non-monolithic window manager adapter
+
+  ,("river wm tall manage proposes stable windows", property prop_river_wm_tall_manage_proposes_stable_windows)
+  ,("river wm shrink requests manage dirty", property prop_river_wm_shrink_requests_manage_dirty)
+  ,("river wm full hides non-layout windows", property prop_river_wm_full_hides_non_layout_windows)
+  ,("river wm tall render uses output position", property prop_river_wm_tall_render_uses_output_position)
+  ,("river wm stackset updates request manage", property prop_river_wm_stackset_updates_request_manage)
+  ,("river wm pointer enter focuses window", property prop_river_wm_pointer_enter_focuses_window)
+  ,("river wm pointer enter respects click to focus", property prop_river_wm_pointer_enter_respects_click_to_focus)
+  ,("river wm mouse follows keyboard focus", property prop_river_wm_mouse_follows_keyboard_focus)
+  ,("river wm forced mouse follow warps same focused window", property prop_river_wm_forced_mouse_follow_warps_same_focused_window)
+  ,("river wm pointer focus does not warp pointer", property prop_river_wm_pointer_focus_does_not_warp_pointer)
+  ,("river wm text parses window created", property prop_wm_text_parse_window_created)
+  ,("river wm text parses command", property prop_wm_text_parse_command_preserves_words)
+  ,("river wm text formats request batch", property prop_wm_text_format_request_batch)
 
   ] <>
   prop_laws_Stack

@@ -62,9 +62,25 @@ library
                    XMonad.Main
                    XMonad.ManageHook
                    XMonad.Operations
+                   XMonad.River.WindowManager
+                   XMonad.River.WindowManager.TextProtocol
+                   XMonad.River.WindowManager.Wayland
                    XMonad.StackSet
   other-modules:   Paths_xmonad
+                   XMonad.River.Generated.Wayland.Client.Core
+                   XMonad.River.Generated.Wayland.Client.Protocol.RiverLayerShellV1
+                   XMonad.River.Generated.Wayland.Client.Protocol.RiverWindowManagementV1
+                   XMonad.River.Generated.Wayland.Client.Protocol.RiverXkbBindingsV1
+                   XMonad.River.Generated.Wayland.Client.Protocol.Wayland
+                   XMonad.River.Generated.Wayland.Protocol.RiverLayerShellV1
+                   XMonad.River.Generated.Wayland.Protocol.RiverWindowManagementV1
+                   XMonad.River.Generated.Wayland.Protocol.RiverXkbBindingsV1
+                   XMonad.River.Generated.Wayland.Protocol.Wayland
   hs-source-dirs:  src
+                   generated/river-wayland/src
+  include-dirs:    generated/river-wayland/cbits
+  c-sources:       generated/river-wayland/cbits/wayland-client-protocols.c
+  pkgconfig-depends: wayland-client
   build-depends:   base                  >= 4.12 && < 5
                  , X11                   >= 1.10 && < 1.11
                  , containers
@@ -106,6 +122,38 @@ executable xmonad
     if impl(ghc >= 9.10)
        ghc-options: -Wno-incomplete-record-selectors
 
+executable xmonad-river-wm-engine
+  main-is:       Main.hs
+  hs-source-dirs: tools/xmonad-river-wm-engine
+  build-depends: base, xmonad
+  ghc-options:   -Wall -Wno-unused-do-bind
+  default-language: Haskell2010
+
+  -- Keep this in sync with the oldest version in 'tested-with'
+  if impl(ghc > 8.6.5)
+    ghc-options:   -Wno-unused-imports
+
+  if flag(pedantic)
+    ghc-options:   -Werror
+    if impl(ghc >= 9.10)
+       ghc-options: -Wno-incomplete-record-selectors
+
+executable xmonad-river-wm-native
+  main-is:       Main.hs
+  hs-source-dirs: tools/xmonad-river-wm-native
+  build-depends: base, xmonad
+  ghc-options:   -Wall -Wno-unused-do-bind
+  default-language: Haskell2010
+
+  -- Keep this in sync with the oldest version in 'tested-with'
+  if impl(ghc > 8.6.5)
+    ghc-options:   -Wno-unused-imports
+
+  if flag(pedantic)
+    ghc-options:   -Werror
+    if impl(ghc >= 9.10)
+       ghc-options: -Wno-incomplete-record-selectors
+
 test-suite properties
   type:           exitcode-stdio-1.0
   main-is:        Properties.hs
@@ -118,6 +166,8 @@ test-suite properties
                   Properties.Insert
                   Properties.Layout.Full
                   Properties.Layout.Tall
+                  Properties.River.WindowManager
+                  Properties.River.WindowManager.TextProtocol
                   Properties.Screen
                   Properties.Shift
                   Properties.Stack

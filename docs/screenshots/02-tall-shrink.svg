@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <defs>
+    <linearGradient id="screen" x1="0" x2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#172554"/></linearGradient>
+  </defs>
+  <rect width="1440" height="920" fill="#e5e7eb"/>
+  <text x="80" y="58" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800" fill="#111827">Tall after Shrink</text>
+  <text x="80" y="92" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#475569">The same river windows after xmonad handled a Shrink layout message.</text>
+  <rect x="62" y="112" width="1316" height="756" rx="22" fill="#020617"/>
+  <rect x="80" y="130" width="1280" height="720" rx="10" fill="url(#screen)" stroke="#334155" stroke-width="2"/>
+  <text x="704" y="884" text-anchor="middle" font-family="monospace" font-size="16" fill="#475569">rendered from xmonad-river-wm-engine set-position/show-window requests</text>
+  <g>
+    <rect x="681" y="610" width="679" height="240" rx="7" fill="#38bdf8" stroke="#f8fafc" stroke-width="3"/>
+    <rect x="681" y="610" width="679" height="30" rx="7" fill="#0f172a" opacity="0.86"/>
+    <circle cx="697" cy="625" r="5" fill="#ef4444"/>
+    <circle cx="715" cy="625" r="5" fill="#f59e0b"/>
+    <circle cx="733" cy="625" r="5" fill="#10b981"/>
+    <text x="1020" y="730" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-size="42" font-weight="700" fill="#082f49">window 1</text>
+    <text x="1020" y="768" text-anchor="middle" font-family="monospace" font-size="18" fill="#e2e8f0">679x240 @ 601,480</text>
+  </g>
+  <g>
+    <rect x="681" y="370" width="679" height="240" rx="7" fill="#f97316" stroke="#f8fafc" stroke-width="3"/>
+    <rect x="681" y="370" width="679" height="30" rx="7" fill="#0f172a" opacity="0.86"/>
+    <circle cx="697" cy="385" r="5" fill="#ef4444"/>
+    <circle cx="715" cy="385" r="5" fill="#f59e0b"/>
+    <circle cx="733" cy="385" r="5" fill="#10b981"/>
+    <text x="1020" y="490" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-size="42" font-weight="700" fill="#082f49">window 2</text>
+    <text x="1020" y="528" text-anchor="middle" font-family="monospace" font-size="18" fill="#e2e8f0">679x240 @ 601,240</text>
+  </g>
+  <g>
+    <rect x="681" y="130" width="679" height="240" rx="7" fill="#22c55e" stroke="#f8fafc" stroke-width="3"/>
+    <rect x="681" y="130" width="679" height="30" rx="7" fill="#0f172a" opacity="0.86"/>
+    <circle cx="697" cy="145" r="5" fill="#ef4444"/>
+    <circle cx="715" cy="145" r="5" fill="#f59e0b"/>
+    <circle cx="733" cy="145" r="5" fill="#10b981"/>
+    <text x="1020" y="250" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-size="42" font-weight="700" fill="#082f49">window 3</text>
+    <text x="1020" y="288" text-anchor="middle" font-family="monospace" font-size="18" fill="#e2e8f0">679x240 @ 601,0</text>
+  </g>
+  <g>
+    <rect x="80" y="130" width="601" height="720" rx="7" fill="#a78bfa" stroke="#f8fafc" stroke-width="3"/>
+    <rect x="80" y="130" width="601" height="30" rx="7" fill="#0f172a" opacity="0.86"/>
+    <circle cx="96" cy="145" r="5" fill="#ef4444"/>
+    <circle cx="114" cy="145" r="5" fill="#f59e0b"/>
+    <circle cx="132" cy="145" r="5" fill="#10b981"/>
+    <text x="380" y="490" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-size="42" font-weight="700" fill="#082f49">window 4</text>
+    <text x="380" y="528" text-anchor="middle" font-family="monospace" font-size="18" fill="#e2e8f0">601x720 @ 0,0</text>
+  </g>
+</svg>
